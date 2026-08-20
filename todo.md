@@ -1,0 +1,42 @@
+# Project TODO
+
+- [x] Define the multilingual RAG latency contract and supported language types.
+- [x] Create knowledge-base schema with editable chunks and administrator-only access.
+- [x] Seed the initial knowledge base with clearly labeled source chunks.
+- [x] Build an in-memory TF-IDF and cosine-similarity index loaded at server start.
+- [x] Implement top-k retrieval with `retrieval_ms` measurement and a strict 180 ms threshold.
+- [x] Implement grounded English, Hindi, and Gujarati answers through language-specific built-in LLM prompts.
+- [x] Add guardrails for off-topic questions and insufficient retrieved context.
+- [x] Implement backend audio upload and Whisper transcription.
+- [x] Build the text input, microphone recording, language selection, and answer experience.
+- [x] Build the chat history panel with source snippets and latency badges.
+- [x] Surface session P50, P70, and P100 retrieval latency analytics for demo evidence.
+- [x] Build the access-controlled administrator knowledge-base editor.
+- [x] Add automated tests for retrieval latency fields, language rules, guardrails, and admin authorization.
+- [x] Verify the complete interface on desktop and mobile, including voice recording controls.
+- [x] Verify the browser microphone recording, transcription, and error-handling flow with explicit test evidence.
+- [x] Prepare click-by-click demonstration, recording, and submission instructions.
+- [x] Fix the server-side audio handoff to use a signed storage URL for Whisper transcription.
+- [x] Accept standard MediaRecorder codec parameters in uploaded audio MIME types.
+- [x] Prepare click-by-click demonstration, recording, and submission instructions.
+- [x] Fix recording errors that leave the interface stuck on the Transcribing state.
+- [x] Recover from empty Whisper transcripts without surfacing a raw API mutation failure to the user.
+- [x] Import a practical multilingual subset of the user-specified AI4Bharat MSMARCO-XI dataset into the knowledge base.
+- [x] Diagnose and repair the live end-to-end voice and answer flow using the updated corpus.
+- [x] Enrich imported MSMARCO-XI chunks with selected translated passages and traceable dataset metadata.
+- [x] Add browser-side live transcription preview and clear asynchronous status for remote voice and answer stages.
+- [x] Distinguish the sub-200 ms local retrieval-preview target from remote transcription and answer timing in the interface.
+- [x] Add beginner-friendly localhost setup and run instructions for the project.
+- [x] Make the direct source-backed answer path the default and disable remote model refinement in the local-first experience.
+- [x] Document the published link, localhost link, and optional local small-model requirements.
+- [x] Fall back from unavailable browser live captions to the media-recording transcription path automatically.
+- [x] Apply selected-passage and metadata enrichment to every imported live MSMARCO-XI chunk.
+- [x] Verify interim browser live-caption transcription in a supported browser environment.
+- [x] Document the native SpeechRecognition availability limitation and retain the verified MediaRecorder/Whisper fallback as the universal voice path.
+- [x] Package the validated MSMARCO-XI subset as a local offline corpus with no database dependency.
+- [x] Make the standard localhost Q&A path run without remote model, transcription, database, or network calls.
+- [x] Move the bundled-corpus retrieval and direct-answer path entirely into the browser so text Q&A makes no HTTP request at all.
+- [x] Benchmark offline source-backed question answering against the 200 ms target and document the accuracy boundary.
+- [x] Prevent weak or unrelated browser-local retrieval matches from returning an incorrect source answer.
+- [x] Expand the reviewed offline knowledge base with high-value English, Hindi, and Gujarati entries and test answer accuracy.
+- [x] Implement the supplied local multilingual RAG workflow: ingestion, guarded retrieval, grounded extraction, and per-stage telemetry.
